@@ -43,6 +43,7 @@
 - TDD(JUnit)
 - Rest Docs(API 명세화)
 - Gradle
+- lombok
 
 ---
 
