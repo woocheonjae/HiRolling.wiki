@@ -2,6 +2,8 @@
 
 롤링페이퍼 서비스, 하이! 롤링
 
+![Hi! Rolling](https://user-images.githubusercontent.com/70932170/218248098-056437a4-f5b5-4655-9c9e-9010b6aca866.png)
+
 # 👩🏻‍👧🏻‍👦🏻 팀원
 
 <table>
