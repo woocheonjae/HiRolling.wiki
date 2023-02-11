@@ -12,7 +12,7 @@
 
 <details><summary><h4>1st Project</h4></summary>
 
-- [1차 미팅_22-12-05](https://github.com/woocheonjae/HiRolling/wiki/Meeting-1_2023-01-30_HiRolling-%EC%8A%A4%ED%94%84%EB%A7%81-%EC%A0%84%ED%99%98-%EC%A0%84%EC%B2%B4-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D)
+- [1차 미팅_22-12-05](https://github.com/woocheonjae/HiRolling/wiki/%5B2nd%5D-1%EC%B0%A8-%EB%AF%B8%ED%8C%85_23-01-30_%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B8%B0%ED%9A%8D)
 </details>
 
 <details><summary><h4>2nd Project</h4></summary>
