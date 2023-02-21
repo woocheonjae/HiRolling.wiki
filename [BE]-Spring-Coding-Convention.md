@@ -65,7 +65,7 @@ woocheonjae.hirolling
 
 ```
 
-## 2. Lombok Annotation
+## 2. Annotation
 
 ### 2.1. 어노테이션은 중요도 순서로 작성
 
