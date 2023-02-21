@@ -8,6 +8,11 @@
 - [Submodule 참고](https://github.com/woocheonjae/HiRolling/wiki/Git-Submodule-%EC%B0%B8%EA%B3%A0)
 </details>
 
+<details open><summary><h3>📐 Convention</h3></summary>
+
+- [Coding Convention](https://github.com/woocheonjae/HiRolling/wiki/%5BBE%5D-Spring-Coding-Convention)
+</details>
+
 <details><summary><h3>🫱🏻‍🫲🏼 회의록</h3></summary>
 
 <details><summary><h4>1st Project</h4></summary>
