@@ -48,6 +48,25 @@ git submodule update
 git submodule update --remote --merge
 ```
 
+# 📢 PR 병합 후 원격 저장소의 최신 내역을 로컬 저장소로 병합할 때
+
+### 1. 원격 저장소의 최신 내역을 로컬 저장소의 main 브랜치로 끌어오기
+
+```bash
+git pull origin main
+```
+
+### 2. 저장소가 기억하는(참조하는) submodule의 커밋 시점으로 업데이트
+
+```bash
+git submodule update --rebase
+```
+
+- `git submoddule update` : 저장소에서 참조하고 있는 submodule의 커밋 히스토리를 .gitmodules 파일에 지정된 커밋으로 업데이트
+
+
+- `rebase` : 병합 시 변경 내역 위에 로컬 커밋을 다시 적용 (로컬 커밋을 일시적으로 제거 후 새로운 변경 사항 적용한 뒤에 다시 로컬 커밋을 새로운 변경 사항 위에 적용) (선형 커밋 기록 생성)
+
 ## ⚠️ 주의사항
 
 - submodule 프로젝트의 변경 사항은 메인 프로젝트보다 먼저 `push` & `pull` 해야 한다.
